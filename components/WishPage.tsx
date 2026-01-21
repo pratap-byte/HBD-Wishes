@@ -1,7 +1,7 @@
 
 import React, { useEffect, useRef, useState } from 'react';
 import { motion } from 'framer-motion';
-import { WISH_MESSAGE, PHOTOS, NANBIYE_URL } from '../constants';
+import { WISH_MESSAGE, NANBIYE_URL } from '../constants';
 import confetti from 'canvas-confetti';
 
 const SparkleEffect: React.FC = () => {
@@ -72,27 +72,11 @@ const WishPage: React.FC = () => {
   }, []);
 
   return (
-    <div className="min-h-screen bg-white flex flex-col md:flex-row p-0 gap-0 overflow-hidden">
+    <div className="min-h-screen bg-white flex flex-col p-0 gap-0 overflow-hidden">
       <audio ref={audioRef} src={NANBIYE_URL} loop />
 
-      {/* Sidebar Image Marquee */}
-      <div className="w-full md:w-4/12 h-64 md:h-screen relative overflow-hidden bg-rose-50 flex-shrink-0 border-r border-rose-100 z-20">
-        <div className="marquee-content flex flex-col animate-marquee">
-          {[...PHOTOS, ...PHOTOS, ...PHOTOS].map((photo, index) => (
-            <div key={index} className="w-full aspect-[3/4] overflow-hidden flex-shrink-0 border-b-2 border-white">
-              <img 
-                src={photo.url} 
-                className="w-full h-full object-cover"
-                loading="eager"
-              />
-            </div>
-          ))}
-        </div>
-        <div className="absolute inset-0 pointer-events-none bg-gradient-to-b from-rose-100/20 via-transparent to-rose-100/20 shadow-inner"></div>
-      </div>
-
       {/* Main Content Area */}
-      <div className="w-full md:w-8/12 h-[calc(100vh-16rem)] md:h-screen overflow-y-auto relative scroll-smooth bg-white custom-scrollbar">
+      <div className="w-full h-screen overflow-y-auto relative scroll-smooth bg-white custom-scrollbar">
         <div className="absolute inset-0 z-0 pointer-events-none overflow-hidden">
           <SparkleEffect />
         </div>
@@ -105,7 +89,7 @@ const WishPage: React.FC = () => {
         >
           <header className="mb-12">
             <span className="text-rose-500 font-bold uppercase tracking-[0.4em] text-[10px] mb-4 block">To my wonderful friend</span>
-            <h1 className="text-6xl md:text-8xl font-romantic text-rose-600 mb-6 leading-tight">Ananthika</h1>
+            <h1 className="text-6xl md:text-8xl font-romantic text-rose-600 mb-6 leading-tight">Rithika</h1>
             <div className="h-1.5 w-20 bg-rose-500/30 rounded-full"></div>
           </header>
 
@@ -130,13 +114,6 @@ const WishPage: React.FC = () => {
       </div>
 
       <style>{`
-        @keyframes marquee {
-          0% { transform: translateY(0); }
-          100% { transform: translateY(-50%); }
-        }
-        .animate-marquee {
-          animation: marquee 60s linear infinite;
-        }
         @keyframes sparkle {
           0%, 100% { transform: scale(0); opacity: 0; }
           50% { transform: scale(1); opacity: 0.6; }

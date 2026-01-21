@@ -59,7 +59,7 @@ const CountdownPage: React.FC<CountdownPageProps> = ({ onFinish }) => {
           Hold your breath...
         </h2>
         <p className="text-rose-100 text-[10px] md:text-xs uppercase tracking-[0.4em] font-black opacity-80">
-          SURPRISE LOADING FOR ANANTHIKA
+          SURPRISE LOADING FOR RITHIKA
         </p>
       </motion.div>
 

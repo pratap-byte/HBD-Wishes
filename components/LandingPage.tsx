@@ -28,7 +28,7 @@ const LandingPage: React.FC<LandingPageProps> = ({ onStart }) => {
           A Celebration of
         </h1>
         <h2 className="text-6xl md:text-9xl font-black text-rose-500 tracking-tighter uppercase italic drop-shadow-md">
-          Ananthika
+          Rithika
         </h2>
       </motion.div>
 
